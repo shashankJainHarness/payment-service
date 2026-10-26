@@ -23,3 +23,8 @@ process:
             description: ""
             depends-on: []
             gitBranch: main-patch-bugbash
+          - activity: asdfgh
+            id: asdfgh
+            name: asdfgh
+            description: <+activityInput.description>
+            depends-on: []
